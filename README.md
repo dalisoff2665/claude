@@ -93,6 +93,20 @@ claude plugin marketplace add dalisoff2665/claude && claude plugin install vibea
 для монтажа — ffmpeg. Старт: `/yt-usa:setup`, потом `/yt-usa:start`.
 Подробно — `plugins/yt-usa/README.md`, что ставить и сколько стоит — `plugins/yt-usa/MCP.md`.
 
+## katie
+
+Кэти — AI-продюсер YouTube. Ведёт несколько каналов сразу (русский, иврит, английский),
+снимает данные без кредитов (Metricool + публичные страницы + подсказки поиска), планирует неделю,
+упаковывает длинные ролики под поиск, переносит рилсы в Shorts черновиками в Metricool,
+чистит архив без удаления и разбирает каждое видео через 48 часов. Публикуешь ты.
+
+```
+/plugin install katie@alisov-tools
+```
+
+Старт: `/katie:setup @канал` → `/katie:audit @канал` → `/katie:week`.
+Подробно — `plugins/katie/README.md`. Англоязычный канал для США с нуля — `yt-usa`, Кэти его подключает.
+
 ## Выпуск новой версии
 
 ```bash

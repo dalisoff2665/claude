@@ -1,0 +1,21 @@
+{
+  "name": "katie",
+  "version": "1.0.0",
+  "description": "Кэти — AI-продюсер YouTube: ведёт несколько каналов (RU, HE, EN), снимает данные без кредитов, планирует неделю, упаковывает ролики, переносит рилсы в Shorts через Metricool, чистит архив и разбирает каждое видео через 48 часов. Публикует только после «да».",
+  "author": {
+    "name": "Daniel Alisov",
+    "url": "https://vibeagent.kz"
+  },
+  "keywords": [
+    "youtube",
+    "shorts",
+    "producer",
+    "metricool",
+    "vidiq",
+    "packaging",
+    "analytics",
+    "multi-channel"
+  ],
+  "homepage": "https://github.com/dalisoff2665/claude/tree/main/plugins/katie",
+  "repository": "https://github.com/dalisoff2665/claude"
+}

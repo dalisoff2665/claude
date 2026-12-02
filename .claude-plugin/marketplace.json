@@ -60,6 +60,23 @@
         "shorts",
         "ai-video"
       ]
+    },
+    {
+      "name": "katie",
+      "source": "./plugins/katie",
+      "displayName": "Кэти — продюсер YouTube",
+      "description": "Кэти — AI-продюсер YouTube для нескольких каналов: снимок каналов без кредитов, аудит, план недели, упаковка длинных роликов под поиск, рилсы → Shorts через Metricool, чистка архива, разбор через 48 часов. Публикует только после «да».",
+      "version": "1.0.0",
+      "category": "content",
+      "keywords": [
+        "youtube",
+        "shorts",
+        "producer",
+        "metricool",
+        "vidiq",
+        "analytics",
+        "multi-channel"
+      ]
     }
   ]
 }
